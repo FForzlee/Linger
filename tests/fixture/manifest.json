@@ -1,0 +1,6 @@
+{
+  "manifest_version": 3,
+  "name": "Linger test NTP",
+  "version": "1.0",
+  "chrome_url_overrides": { "newtab": "custom.html" }
+}

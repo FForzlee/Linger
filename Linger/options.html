@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>留窗设置 · Linger</title>
+  <link rel="icon" href="icons/32.png">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="options.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <img src="icons/128.png" alt="" width="44" height="44">
+      <h1>留窗 <span lang="en">Linger</span></h1>
+    </header>
+    <form>
+      <label><input type="checkbox" name="enabled" disabled>
+        <span>启用窗口保护<small>关掉最后一个网页时，在原窗口打开新标签页。</small></span>
+      </label>
+      <fieldset disabled>
+        <legend>保护范围</legend>
+        <label><input type="radio" name="scope" value="last">
+          <span>仅最后一个窗口<small>只剩一个普通窗口时才保护它。</small></span>
+        </label>
+        <label><input type="radio" name="scope" value="all">
+          <span>每个窗口<small>独立保护每个普通窗口。</small></span>
+        </label>
+      </fieldset>
+    </form>
+    <p role="status"></p>
+  </main>
+</body>
+</html>
